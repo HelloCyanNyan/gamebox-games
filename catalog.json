@@ -1,0 +1,17 @@
+{
+  "schema": "gamebox-catalog-v1",
+  "updatedAt": 1797767000,
+  "games": [
+    {
+      "id": "lightsout",
+      "name": "灭灯",
+      "version": "1.0.0",
+      "engine": "grid-flip-v1",
+      "size": "games/lightsout",
+      "bundle": "games/lightsout/bundle.json",
+      "sha256": "fab5b8d8f16375cd51cd379505f9c134f100db008eacc7bd01abeda51322adfb",
+      "bytes": 268,
+      "internalPage": "pages/play"
+    }
+  ]
+}

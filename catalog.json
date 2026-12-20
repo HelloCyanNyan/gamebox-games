@@ -1,6 +1,6 @@
 {
   "schema": "gamebox-catalog-v1",
-  "updatedAt": 1797767000,
+  "updatedAt": 1797768400,
   "games": [
     {
       "id": "lightsout",
@@ -9,8 +9,8 @@
       "engine": "grid-flip-v1",
       "size": "games/lightsout",
       "bundle": "games/lightsout/bundle.json",
-      "sha256": "fab5b8d8f16375cd51cd379505f9c134f100db008eacc7bd01abeda51322adfb",
-      "bytes": 268,
+      "sha256": "e8930fd1fdbe8bd73acee6641360a1fef3044b84009f7ed8b34b6954ca7231d0",
+      "bytes": 356,
       "internalPage": "pages/play"
     }
   ]
